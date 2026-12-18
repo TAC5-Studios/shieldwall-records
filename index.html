@@ -98,7 +98,7 @@ function render() {
           <button class="row ${x.uuid === S.pick ? "on" : ""}" data-pick="${x.uuid}">
             <span class="n">${esc(x.name)}${x.nick ? ` <span class="muted">(${esc(x.nick)})</span>` : ""}</span>
             ${x.held ? '<span class="tag held">review</span>' : ""}${x.banned ? '<span class="tag ban">banned</span>' : ""}
-            <span class="tag mono">${strikes(x)} strikes</span></button>`).join("") || '<p class="pad muted">No match.</p>'}</div>
+            <span class="tag mono">${strikes(x)} strikes</span></button>`).join("") || `<p class="pad muted">${S.data.players.length ? "No match." : "No players on record yet."}</p>`}</div>
       </div>
       <div class="right card">${p ? detail(p) : '<p class="pad muted">Pick a player to see their full history.</p>'}</div>
     </div>
