@@ -14,5 +14,3 @@ Links expire after 15 minutes (`web_minutes` in `punish.toml`), lock to the firs
 ## Files
 
 - `index.html` - the records page (GitHub Pages)
-
-The relay is the same Cloudflare Worker the Nexus editor uses (`Telmarine/nexus-editor`, `relay/worker.js`).
