@@ -1,0 +1,19 @@
+name = "shieldwall-relay"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+PAGE_ORIGIN = "https://tac5-studios.github.io"
+
+[[r2_buckets]]
+binding = "Sessions"
+bucket_name = "shieldwall-sessions"
+
+# 1 new session per minute per server
+[[ratelimits]]
+name = "RecordsLimit"
+namespace_id = "2201"
+
+  [ratelimits.simple]
+  limit = 1
+  period = 60

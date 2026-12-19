@@ -14,3 +14,5 @@ Links expire after 15 minutes (`web_minutes` in `punish.toml`), lock to the firs
 ## Files
 
 - `index.html` - the records page (GitHub Pages)
+- `relay/worker.js` - the relay (Cloudflare Worker)
+- `relay/wrangler.toml` - the relay's Cloudflare settings
